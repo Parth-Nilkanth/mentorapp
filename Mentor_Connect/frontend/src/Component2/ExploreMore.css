@@ -1,0 +1,284 @@
+/* Main layout */
+.mentor-recommendations-wrapper {
+    background-color: #f1f4f8;
+    padding: 40px;
+  }
+  
+  .mentor-section-title {
+    text-align: center;
+    margin-bottom: 40px;
+    font-size: 32px;
+    font-weight: 600;
+  }
+  
+  /* Cards container - using grid */
+  .mentor-grid-container {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(380px, 1fr)); /* wider min width */
+    gap: 30px;
+    justify-items: center;
+  }
+  
+  /* Mentor Card */
+  .mentor-card-wrapper {
+    background-color: #ffffff;
+    border: 8px solid hsl(210, 7%, 95%);
+    border-radius: 20px;
+    box-shadow: 0 8px 20px rgba(0, 0, 0, 0.08);
+    transition: transform 0.3s ease, box-shadow 0.3s ease;
+    width: 100%;
+    max-width: 420px; /* 💡 Increased width */
+    height: 540px;     /* 💡 Increased height */
+    display: flex;
+    flex-direction: column;
+  }
+  
+  .mentor-card-wrapper:hover {
+    transform: translateY(-5px);
+    box-shadow: 0 12px 30px rgba(0, 0, 0, 0.15);
+  }
+  
+  /* Card header with background */
+  .card-header-bg-image {
+    height: 150px;
+    background-size: cover;
+    background-position: center;
+    position: relative;
+    border: 10px solid #fff;
+    background-image: url('/src/assets/profile_bg.jpg'); /* Add the correct path to your background image here */
+  }
+  
+  /* Profile image */
+  .profile-image {
+    width: 120px;
+    height: 120px;
+    border-radius: 50%;
+    object-fit: cover;
+    border: 6px solid #ffffff;
+    position: absolute;
+    bottom: -60px;
+    left: 50%;
+    transform: translateX(-50%);
+    box-shadow: 0 6px 20px rgba(0, 0, 0, 0.15);
+    background-color: #fff;
+  }
+  
+  /* Card content */
+  .card-content-body {
+    margin-top: 60px;
+    padding: 20px 18px 16px;
+    overflow-y: auto;
+  }
+  
+  .card-title-text {
+    font-size: 22px;
+    font-weight: 700;
+    color: #222;
+    margin-bottom: 14px;
+  }
+  
+  .card-content-body p {
+    font-size: 16px;
+    color: #0d0c0c;
+    margin: 6px 0;
+    line-height: 1.4;
+  }
+  
+  /* Connect Button */
+  .connect-button {
+    background-color: #069ff8;
+    color: #fff;
+    font-size: 16px;
+    padding: 10px 20px;
+    border: none;
+    border-radius: 10px;
+    box-shadow: 0 4px 14px rgba(0, 123, 255, 0.2);
+    cursor: pointer;
+    transition: background-color 0.3s ease, transform 0.2s ease;
+  }
+  
+  .connect-button:hover {
+    background-color: #0056b3;
+    transform: scale(1.03);
+  }
+  
+  /* Text feedback */
+  .loading-message,
+  .error-message,
+  .no-results-message {
+    text-align: center;
+    font-size: 18px;
+    color: #333;
+  }
+  
+  /* Explore more container */
+  .explore-more-section {
+    background-color: white;
+    color: black;
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+    padding: 40px 20px;
+    max-width: 1200px;
+    margin: 0 auto;
+  }
+  
+  .page-header-section {
+    text-align: center;
+    margin-bottom: 40px;
+    padding: 40px 20px;
+    background: linear-gradient(90deg, #6a11cb 0%, #2575fc 100%);
+    color: white;
+    border-radius: 12px;
+    box-shadow: 0 4px 12px rgba(0, 0, 0, 0.1);
+  }
+  
+  .page-title-text {
+    font-size: 48px;
+    margin-bottom: 10px;
+  }
+  
+  .introduction-text {
+    font-size: 18px;
+    max-width: 600px;
+    margin: 0 auto;
+    color: #e0e0e0;
+  }
+  
+  .section-title-text {
+    text-align: center;
+    font-size: 32px;
+    margin: 40px 0 20px;
+    color: #2c3e50;
+  }
+  
+  /* Grid Setup */
+  .category-grid-wrapper,
+  .mentor-grid-wrapper {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+    gap: 20px;
+    justify-items: center;
+  }
+  
+  .category-card-wrapper,
+  .mentor-card-wrapper {
+    width: 100%;
+    max-width: 350px;
+    text-align: center;
+    padding: 20px;
+    border-radius: 12px;
+    color: white;
+    font-weight: bold;
+    transition: transform 0.3s ease, box-shadow 0.3s ease;
+    cursor: pointer;
+  }
+  
+  .category-card-wrapper:hover,
+  .mentor-card-wrapper:hover {
+    transform: translateY(-8px);
+    box-shadow: 0 8px 16px rgba(0, 0, 0, 0.15);
+  }
+  
+  /* Category Colors */
+  .category-web { background-color: #4CAF50; }
+  .category-ai { background-color: #2196F3; }
+  .category-data { background-color: #FF9800; }
+  .category-cloud { background-color: #9C27B0; }
+  .category-ui { background-color: #3F51B5; }
+  .category-cyber { background-color: #009688; }
+  
+  /* Mentor Card */
+  .mentor-card-wrapper {
+    width: 100%;
+    max-width: 350px;
+    height: 400px;
+    border-radius: 12px;
+    background-color: #ffffff;
+    color: #333;
+    overflow: hidden;
+    text-align: center;
+    box-shadow: 0 4px 10px rgba(0, 0, 0, 0.1);
+    transition: transform 0.3s ease, box-shadow 0.3s ease;
+    display: flex;
+    flex-direction: column;
+  }
+  
+  .mentor-card-wrapper:hover {
+    transform: translateY(-6px);
+    box-shadow: 0 8px 16px rgba(0, 0, 0, 0.2);
+  }
+  
+  .mentor-card-background {
+    width: 100%;
+    height: 50%; 
+    background-size: cover;
+    background-position: center;
+    border-radius: 12px 12px 0 0;
+    position: relative;
+    background-image: url('/src/assets/profile_bg.jpg'); 
+  }
+  
+  /* Profile image - Centered in the card */
+  .mentor-profile-image {
+    width: 120px;
+    height: 120px;
+    border-radius: 50%;
+    position: absolute;
+    top: 50%;
+    left: 50%;
+    transform: translate(-50%, -50%);
+    border: 4px solid white;
+    object-fit: cover;
+  }
+  
+  .mentor-card-wrapper h3 {
+    margin: 20px 0 5px;
+    font-size: 22px;
+  }
+  
+  .mentor-card-wrapper p {
+    color: #666;
+    font-size: 14px;
+    margin-top: 5px;
+  }
+  
+  .mentor-experience-text {
+    font-weight: bold;
+    font-size: 16px;
+  }
+  
+  .mentor-details-text {
+    font-size: 14px;
+    color: #999;
+    margin-top: 8px;
+  }
+  
+  /* Topic Tags */
+  .topic-tags-wrapper {
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: center;
+    gap: 15px;
+    margin-top: 20px;
+  }
+  
+  .topic-tag-wrapper {
+    padding: 10px 20px;
+    border-radius: 20px;
+    font-size: 16px;
+    font-weight: 500;
+    color: white;
+    cursor: pointer;
+    transition: transform 0.3s ease, opacity 0.3s ease;
+  }
+  
+  .topic-tag-wrapper:hover {
+    transform: scale(1.05);
+    opacity: 0.9;
+  }
+  
+  .topic-react { background-color: #61DAFB; }
+  .topic-python { background-color: #4B8BBE; }
+  .topic-aws { background-color: #FF9900; }
+  .topic-docker { background-color: #0db7ed; }
+  .topic-figma { background-color: #F24E1E; }
+  .topic-sql { background-color: #003B57; }

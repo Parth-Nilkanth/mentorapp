@@ -1,0 +1,252 @@
+/* Mentor Card Styles */
+.mentor-card {
+  width: 350px;
+  border: 1px solid #e5e7eb;
+  border-radius: 12px;
+  overflow: hidden;
+  box-shadow: 0 10px 6px rgba(0, 0, 0, 0.1);
+  background: white;
+}
+
+.mentor-image {
+  width: 100%;
+  height: 150px;
+  object-fit: cover;
+}
+
+.mentor-content {
+  padding: 16px;
+}
+
+.mentor-name {
+  font-size: 1.25rem;
+  font-weight: 600;
+  color: #1f2937;
+}
+
+.mentor-profession {
+  font-size: 0.875rem;
+  color: #6b7280;
+}
+
+.mentor-ratings {
+  display: flex;
+  align-items: center;
+  gap: 4px;
+  color: #facc15;
+  margin: 8px 0;
+}
+
+.mentor-company {
+  font-size: 0.875rem;
+  color: #6b7280;
+  margin-bottom: 12px;
+}
+
+.mentor-button {
+  width: 100%;
+  background-color: #3b82f6;
+  color: white;
+  padding: 10px;
+  border: none;
+  border-radius: 6px;
+  cursor: pointer;
+  transition: background 0.3s ease;
+}
+
+.mentor-button:hover {
+  background-color: #2563eb;
+}
+
+/* Component-Specific Navbar */
+.component-navbar {
+  background-color: #3e2723;
+  color: white;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding: 18px 60px;
+  font-family: 'Segoe UI', sans-serif;
+  box-shadow: 0 4px 10px rgba(0, 0, 0, 0.15);
+}
+
+.component-navbar h2 {
+  margin: 0;
+  font-size: 28px;
+  font-weight: 700;
+}
+
+.component-navbar a {
+  color: white;
+  text-decoration: none;
+  margin-left: 30px;
+  font-size: 18px;
+  font-weight: 600;
+  transition: color 0.3s ease;
+}
+
+.component-navbar a:hover {
+  color: #ffab91;
+}
+
+/* Header Section */
+.header-section {
+  text-align: center;
+  padding: 40px 20px;
+}
+
+.header-section h1 {
+  font-size: 34px;
+  color: #3e2723;
+  margin-bottom: 10px;
+}
+
+.header-section p {
+  font-size: 18px;
+  color: #6d4c41;
+  margin-bottom: 30px;
+}
+
+/* Search Input */
+.search-input {
+  width: 80%;
+  max-width: 600px;
+  padding: 14px 20px;
+  font-size: 16px;
+  border: 2px solid #d7ccc8;
+  border-radius: 10px;
+  background-color: #f3e5f5;
+  box-shadow: 0 2px 4px rgba(0,0,0,0.1);
+  transition: 0.3s ease;
+}
+
+.search-input:focus {
+  border-color: #8d6e63;
+  outline: none;
+  box-shadow: 0 0 10px rgba(141, 110, 99, 0.4);
+}
+
+/* Error or Loading messages */
+.error {
+  color: red;
+  text-align: center;
+  font-weight: bold;
+  padding: 10px;
+}
+
+/* Grid layout */
+.mentor-grid {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 20px;
+  padding: 20px;
+}
+
+/* card style */
+
+/* Container for mentor cards */
+.mentor-grid {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: center;
+  gap: 20px;
+  padding: 2rem;
+}
+
+/* Mentor card style (fixed width to fit 3 per row) */
+.mentor-card {
+  background-color: #fff;
+  border-radius: 16px;
+  box-shadow: 0 5px 15px rgba(0, 0, 0, 0.1);
+  overflow: hidden;
+  text-align: center;
+  display: flex;
+  flex-direction: column;
+  width: 300px;
+  transition: transform 0.3s;
+}
+
+/* Hover effect */
+.mentor-card:hover {
+  transform: translateY(-5px);
+}
+
+.card-header-bg {
+  height: 120px;
+  background-size: cover;
+  background-position: center;
+  position: relative;
+}
+
+.profile-img {
+  width: 100px;
+  height: 100px;
+  border-radius: 50%;
+  border: 5px solid #fff;
+  position: absolute;
+  bottom: -50px;
+  left: 50%;
+  transform: translateX(-50%);
+  background-color: #fff;
+  object-fit: cover;
+}
+
+.card-body {
+  margin-top: 60px;
+  padding: 1.5rem;
+  display: flex;
+  flex-direction: column;
+  flex-grow: 1;
+  justify-content: space-between;
+}
+
+.card-body h3 {
+  margin-bottom: 0.5rem;
+}
+
+.card-body p {
+  margin: 0.5rem 0;
+  
+  font-size: 0.95rem;
+  color: #444;
+}
+
+.card-connect-btn {
+  background-color: #0099ff;
+  color: white;
+  border: none;
+  padding: 10px 0;
+  width: 100%;
+  border-radius: 8px;
+  cursor: pointer;
+  font-size: 1rem;
+  margin-top: 1rem;
+}
+
+.card-connect-btn:hover {
+  background-color: #007acc;
+}
+
+.linkedin-link {
+  color: #0073b1;
+  word-break: break-word;
+  text-decoration: none;
+}
+
+.linkedin-link:hover {
+  text-decoration: underline;
+}
+
+/* Responsive for tablets */
+@media (max-width: 992px) {
+  .mentor-card {
+    width: 45%;
+  }
+}
+
+/* Responsive for mobile */
+@media (max-width: 600px) {
+  .mentor-card {
+    width: 100%;
+  }
+}

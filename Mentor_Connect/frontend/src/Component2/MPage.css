@@ -1,0 +1,120 @@
+/* Ensure html and body take up full height */
+html, body {
+    height: 100%;
+    margin: 0;
+    padding: 0;
+    font-family: 'Arial', sans-serif;
+}
+
+/* Wrapper with slightly darker background */
+.mentor-page-wrapper {
+    background-color: #dfe3ea; /* Lightly darkened background */
+    min-height: 100vh;
+    padding: 20px;
+    box-sizing: border-box;
+}
+
+/* Mentor card container */
+.mentor-card {
+    max-width: 600px;
+    background: #f9f9ff;
+    padding: 20px;
+    border-radius: 10px;
+    box-shadow: 0 4px 8px rgba(0, 0, 0, 0.1);
+    margin: 40px auto;
+}
+
+/* Mentor header (photo and info) */
+.mentor-header {
+    display: flex;
+    align-items: center;
+    gap: 15px;
+    margin-bottom: 20px;
+}
+
+/* Mentor profile photo */
+.mentor-photo {
+    width: 80px;
+    height: 80px;
+    border-radius: 50%;
+    border: 2px solid #5c50fc;
+    object-fit: cover;
+}
+
+/* Basic info: name and email */
+.mentor-basic-info h1 {
+    font-size: 20px;
+    font-weight: bold;
+    color: #222;
+    margin: 0;
+}
+
+.mentor-basic-info p {
+    font-size: 14px;
+    color: #666;
+    margin: 2px 0 0;
+}
+
+/* Section styling */
+.mentor-section {
+    margin-bottom: 15px;
+}
+
+.mentor-section h2 {
+    font-size: 16px;
+    font-weight: bold;
+    color: #333;
+    margin-bottom: 5px;
+}
+
+.mentor-section p {
+    font-size: 14px;
+    color: #555;
+    margin: 0;
+}
+
+/* Skills list */
+.skills {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 8px;
+    padding: 0;
+    list-style: none;
+}
+
+.skills li {
+    background: #e9ebff;
+    color: #4c46f3;
+    font-size: 13px;
+    padding: 6px 12px;
+    border-radius: 15px;
+}
+
+/* Call button */
+.connect-btn {
+    background: #5c50fc;
+    color: #fff;
+    border: none;
+    padding: 10px 15px;
+    font-size: 14px;
+    border-radius: 5px;
+    cursor: pointer;
+    transition: background 0.3s ease;
+}
+
+.connect-btn:hover {
+    background: #4639e8;
+}
+
+.connect-btn:disabled {
+    background: #ccc;
+    cursor: not-allowed;
+}
+
+/* Message for missing mentor */
+.no-mentor-msg {
+    text-align: center;
+    font-size: 16px;
+    color: #999;
+    padding-top: 100px;
+}

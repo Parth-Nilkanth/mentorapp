@@ -1,0 +1,86 @@
+/* Background */
+.mentor-wrapper {
+    height: 100vh;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    background: linear-gradient(135deg, #d7ccc8, #a1887f); /* Soft brown gradient */
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+  }
+  
+  /* Form Container */
+  .mentor-form {
+    background: #fffaf4;
+    padding: 50px 60px;
+    border-radius: 20px;
+    box-shadow: 0 15px 35px rgba(0, 0, 0, 0.2);
+    width: 100%;
+    max-width: 700px;
+    min-height: 350px;
+    text-align: center;
+  }
+  
+  .wide-form {
+    max-width: 750px;
+    min-height: 400px;
+  }
+  
+  /* Heading with icon */
+  .mentor-form h1 {
+    font-size: 32px;
+    color: #4e342e;
+    margin-bottom: 30px;
+  }
+  
+  /* Label */
+  .mentor-form label {
+    display: block;
+    font-weight: 600;
+    margin-bottom: 10px;
+    text-align: left;
+    color: #5e4636;
+    font-size: 16px;
+  }
+  
+  /* Input */
+  .mentor-form input[type="text"] {
+    width: 100%;
+    padding: 15px;
+    border: 2px solid #d7ccc8;
+    border-radius: 12px;
+    font-size: 17px;
+    transition: all 0.3s ease;
+    margin-bottom: 30px;
+    background: #ffffff;
+  }
+  
+  .mentor-form input[type="text"]:focus {
+    border-color: #8d6e63;
+    outline: none;
+    box-shadow: 0 0 10px rgba(141, 110, 99, 0.4);
+  }
+  
+  /* Button with icon */
+  .mentor-form button {
+    width: 100%;
+    background: #6d4c41;
+    color: white;
+    border: none;
+    padding: 14px;
+    font-size: 18px;
+    font-weight: bold;
+    border-radius: 10px;
+    cursor: pointer;
+    transition: background 0.3s ease, transform 0.2s ease;
+  }
+  
+  .mentor-form button:hover {
+    background: #5d4037;
+    transform: scale(1.02);
+  }
+  
+  .mentor-form button:disabled {
+    background: #bcaaa4;
+    cursor: not-allowed;
+  }
+  

@@ -1,0 +1,28 @@
+.notification-bar {
+    background-color: #ffffff; /* Clean White Background */
+    padding: 12px;
+    border-bottom: 3px solid #8d6e63; /* Soft Chocolate Border */
+    box-shadow: 0 4px 8px rgba(141, 110, 99, 0.2); /* Subtle Shadow for Depth */
+}
+
+.notification-item {
+    background-color: #f5ebe0; /* Light Coffee Cream */
+    padding: 10px;
+    margin: 6px 0;
+    border-left: 4px solid #8d6e63; /* Chocolate Accent */
+    border-radius: 6px;
+    color: #4e342e; /* Rich Coffee Text */
+    font-weight: bold;
+}
+
+.notification-bar p {
+    text-align: center;
+    color: #5d4037; /* Deep Coffee Tone */
+    font-weight: bold;
+}
+
+.notification-item:hover {
+    background-color: #e3d5ca; /* Soft Latte Shade on Hover */
+    cursor: pointer;
+    transition: background-color 0.3s ease;
+}

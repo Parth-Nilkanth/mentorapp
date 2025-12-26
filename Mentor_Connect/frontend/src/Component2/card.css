@@ -1,0 +1,111 @@
+/* Main layout */
+.mentor-recommendations-wrapper {
+  background-color: #f1f4f8;
+  padding: 40px;
+}
+
+.mentor-title {
+  text-align: center;
+  margin-bottom: 40px;
+  font-size: 32px;
+  font-weight: 600;
+}
+
+/* Cards container - using grid */
+.mentor-cards-container {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(380px, 1fr)); /* wider min width */
+  gap: 30px;
+  justify-items: center;
+}
+
+/* Mentor Card */
+.mentor-card {
+  background-color: #ffffff;
+  border: 8px solid hsl(210, 7%, 95%);
+  border-radius: 20px;
+  box-shadow: 0 8px 20px rgba(0, 0, 0, 0.08);
+  transition: transform 0.3s ease, box-shadow 0.3s ease;
+  width: 100%;
+  max-width: 420px; /* 💡 Increased width */
+  height: 540px;     /* 💡 Increased height */
+  display: flex;
+  flex-direction: column;
+}
+
+.mentor-card:hover {
+  transform: translateY(-5px);
+  box-shadow: 0 12px 30px rgba(0, 0, 0, 0.15);
+}
+
+/* Card header with background */
+.card-header-bg {
+  height: 150px;
+  background-size: cover;
+  background-position: center;
+  position: relative;
+  border: 10px solid #fff;
+}
+
+/* Profile image */
+.profile-img {
+  width: 120px;
+  height: 120px;
+  border-radius: 50%;
+  object-fit: cover;
+  border: 6px solid #ffffff;
+  position: absolute;
+  bottom: -60px;
+  left: 50%;
+  transform: translateX(-50%);
+  box-shadow: 0 6px 20px rgba(0, 0, 0, 0.15);
+  background-color: #fff;
+}
+
+/* Card content */
+.card-body-content {
+  margin-top: 60px;
+  padding: 20px 18px 16px;
+  overflow-y: auto;
+}
+
+.card-title {
+  font-size: 22px;
+  font-weight: 700;
+  color: #222;
+  margin-bottom: 14px;
+}
+
+.card-body-content p {
+  font-size: 16px;
+  color: #0d0c0c;
+  margin: 6px 0;
+  line-height: 1.4;
+}
+
+/* Connect Button */
+.card-connect-btn {
+  background-color: #069ff8;
+  color: #fff;
+  font-size: 16px;
+  padding: 10px 20px;
+  border: none;
+  border-radius: 10px;
+  box-shadow: 0 4px 14px rgba(0, 123, 255, 0.2);
+  cursor: pointer;
+  transition: background-color 0.3s ease, transform 0.2s ease;
+}
+
+.card-connect-btn:hover {
+  background-color: #0056b3;
+  transform: scale(1.03);
+}
+
+/* Text feedback */
+.loading-text,
+.error-text,
+.no-results-text {
+  text-align: center;
+  font-size: 18px;
+  color: #333;
+  }

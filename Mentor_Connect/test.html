@@ -1,0 +1,73 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Profile Settings</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <div class="container">
+    <!-- Sidebar -->
+    <aside class="sidebar">
+      <h2>Settings</h2>
+      <nav>
+        <ul>
+          <li><a href="#" class="active">Profile</a></li>
+          <li><a href="#">Account</a></li>
+          <li><a href="#">Notifications</a></li>
+          <li><a href="#">Privacy</a></li>
+        </ul>
+      </nav>
+    </aside>
+
+    <!-- Main Content -->
+    <main class="main-content">
+      <h1>Profile Settings</h1>
+      <form>
+        <!-- Profile Picture -->
+        <div class="form-group">
+          <label for="profile-picture">Profile Picture</label>
+          <div class="profile-picture">
+            <img src="default-avatar.png" alt="Profile Picture" id="profile-img">
+            <input type="file" id="profile-picture" accept="image/*">
+          </div>
+        </div>
+
+        <!-- Name -->
+        <div class="form-group">
+          <label for="name">Name</label>
+          <input type="text" id="name" placeholder="Your Name">
+        </div>
+
+        <!-- Email -->
+        <div class="form-group">
+          <label for="email">Email</label>
+          <input type="email" id="email" placeholder="your.email@example.com">
+        </div>
+
+        <!-- Bio -->
+        <div class="form-group">
+          <label for="bio">Bio</label>
+          <textarea id="bio" placeholder="Tell us about yourself..."></textarea>
+        </div>
+
+        <!-- Save Changes Button -->
+        <button type="submit" class="btn-save">Save Changes</button>
+      </form>
+    </main>
+  </div>
+
+  <script>
+    // JavaScript to handle profile picture preview
+    document.getElementById('profile-picture').addEventListener('change', function(event) {
+      const reader = new FileReader();
+      reader.onload = function() {
+        const output = document.getElementById('profile-img');
+        output.src = reader.result;
+      };
+      reader.readAsDataURL(event.target.files[0]);
+    });
+  </script>
+</body>
+</html>

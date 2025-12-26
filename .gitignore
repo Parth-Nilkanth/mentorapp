@@ -1,0 +1,21 @@
+# Node modules in both frontend and backend
+frontend/node_modules/
+backend/node_modules/
+
+# Logs
+*.log
+npm-debug.log*
+
+# Environment files
+frontend/.env
+backend/.env
+
+# OS and Editor junk
+.DS_Store
+*.swp
+*.swo
+
+# Optional: build folders (React or other compiled output)
+frontend/build/
+frontend/dist/
+backend/dist/
